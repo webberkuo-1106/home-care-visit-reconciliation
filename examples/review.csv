@@ -1,0 +1,5 @@
+visit_id,worker_id,issue,related_visit
+V01,W1,overlap,V02
+V03,W2,missing_check_out,
+V04,W2,missing_both,
+V05,W3,missing_check_in,
